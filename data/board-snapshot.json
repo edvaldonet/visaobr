@@ -1,0 +1,16 @@
+{"exportedAt":"2026-12-16T01:12:00-03:00","note":"Snapshot resumido do painel no Muse; cards de exemplo e testes do Edvaldo. Use Exportar JSON no sistema para o estado completo e atualizado.","participants":["Edvaldo","Fabiano","Felipe","Catarina"],"cards":[
+{"traceCode":"ID-001","title":"Hardening e MFA em consoles de gerenciamento (iDRAC/iLO/vCenter)","stage":"pronto","pillar":"centralidade","theme":"seguranca_compliance","month":"jan"},
+{"traceCode":"ID-002","title":"Dashboard de capacidade CPU/memória/storage por cluster com alerta de saturação","stage":"pronto","pillar":"centralidade","theme":"capacidade_performance","month":"jan"},
+{"traceCode":"ID-003","title":"Padronizar runbooks de manutenção e passagem de turno","stage":"pronto","pillar":"eficiencia","theme":"processo_documentacao","month":"jan"},
+{"traceCode":"ID-004","title":"Revisar e reduzir VMs órfãs/snapshots antigos para liberar storage","stage":"pronto","pillar":"eficiencia","theme":"capacidade_performance","month":"jan"},
+{"traceCode":"ID-005","title":"Resolver vulnerabilidades críticas dos hosts ESXi","stage":"pronto","pillar":"eficiencia","theme":"seguranca_compliance","month":"fev"},
+{"traceCode":"ID-006","title":"Monitoramento preditivo de falha de disco/RAID","stage":"pronto","pillar":"centralidade","theme":"observabilidade","month":"fev"},
+{"traceCode":"ID-007","title":"Assistente de IA para triagem de incidentes de infraestrutura","stage":"refinando","pillar":"ai_first","theme":"automacao","month":"fev"},
+{"traceCode":"ID-008","title":"Automatizar provisionamento de VM padrão com template e aprovação","stage":"refinando","pillar":"aceleracao","theme":"automacao","month":"mar","squad":"produtos","aiRefined":true},
+{"traceCode":"ID-009","title":"Troca programada de hosts fora de garantia (lifecycle)","stage":"refinando","pillar":"eficiencia","theme":"lifecycle_hardware","month":"mar"},
+{"traceCode":"ID-010","title":"Catálogo de serviços de infraestrutura com SLA publicado","stage":"refinando","pillar":"centralidade","theme":"processo_documentacao","month":"mar"},
+{"traceCode":"ID-011","title":"Migrar tudo para nuvem pública","stage":"refinando","claimedBy":"Edvaldo"},
+{"traceCode":"ID-012","title":"Trocar ferramenta de backup","stage":"refinando","claimedBy":"Edvaldo"},
+{"traceCode":"ID-013","title":"Criar laboratório de testes permanente","stage":"ideias","pillar":"eficiencia","theme":"lifecycle_hardware","month":"mar","aiRefined":true},
+{"traceCode":"ID-014","title":"Automatizar relatórios em planilha","stage":"ideias"},
+{"traceCode":"ID-015","title":"Avaliar nova plataforma de virtualização","stage":"refinando"}]}

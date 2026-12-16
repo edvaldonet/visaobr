@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Desmembramento para o Jira via IA",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["epic", "stories", "doneCriteria", "openQuestions"],
+  "properties": {
+    "epic": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["title", "description"],
+      "properties": {
+        "title": { "type": "string" },
+        "description": { "type": "string" },
+        "jiraKey": { "type": "string" },
+        "jiraUrl": { "type": "string" }
+      }
+    },
+    "stories": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["title"],
+        "properties": {
+          "title": { "type": "string" },
+          "acceptanceCriteria": { "type": "string", "description": "Critérios separados por ;" },
+          "estimate": { "type": "string" },
+          "sprint": { "type": "string" },
+          "jiraKey": { "type": "string" },
+          "jiraUrl": { "type": "string" },
+          "subtasks": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["title"],
+              "properties": {
+                "title": { "type": "string" },
+                "responsible": { "type": "string" },
+                "jiraKey": { "type": "string" },
+                "jiraUrl": { "type": "string" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "doneCriteria": { "type": "string", "description": "Critérios separados por ;" },
+    "openQuestions": { "type": "string", "description": "Perguntas separadas por ;" }
+  }
+}

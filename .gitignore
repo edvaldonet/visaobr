@@ -1,0 +1,19 @@
+# Dependências e builds
+node_modules/
+frontend/node_modules/
+frontend/dist/
+__pycache__/
+*.pyc
+.venv/
+backend/.venv/
+
+# Banco local e backups
+data/backlog.db
+data/backlog.db-wal
+data/backlog.db-shm
+backups/
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.log
